@@ -1,0 +1,49 @@
+{
+  "presets": [
+    {
+      "emoji": "📦", "text": "In magazzino", "colorHex": "854F0B", "scene": "magazzino",
+      "joke": "Disperso tra i bancali.\nSe non torno, mandate il muletto.",
+      "lightHex": "FAEEDA", "accentHex": "FAC775"
+    },
+    {
+      "emoji": "🏢", "text": "In ufficio", "colorHex": "185FA5", "scene": "ufficio",
+      "joke": "Sono in un altro ufficio.\nSì, ne esistono altri.",
+      "lightHex": "E6F1FB", "accentHex": "85B7EB"
+    },
+    {
+      "emoji": "☕", "text": "In pausa", "colorHex": "712B13", "scene": "pausa",
+      "joke": "Ricarica in corso…\nNon staccare la spina.",
+      "lightHex": "FAECE7", "accentHex": "F0997B"
+    },
+    {
+      "emoji": "🚬", "text": "Pausa sigaretta", "colorHex": "444441", "scene": "sigaretta",
+      "joke": "Fuori a prendere aria.\nAria… più o meno.",
+      "lightHex": "F1EFE8", "accentHex": "B4B2A9"
+    },
+    {
+      "emoji": "🍝", "text": "Pausa pranzo", "colorHex": "27500A", "scene": "pranzo",
+      "joke": "La pasta non aspetta.\nVoi sì. Grazie.",
+      "lightHex": "EAF3DE", "accentHex": "97C459"
+    },
+    {
+      "emoji": "👥", "text": "In riunione", "colorHex": "3C3489", "scene": "riunione",
+      "joke": "Questa riunione poteva\nessere una mail.",
+      "lightHex": "EEEDFE", "accentHex": "AFA9EC"
+    },
+    {
+      "emoji": "⏱️", "text": "Torno subito", "colorHex": "085041", "scene": "torno",
+      "joke": "*subito all'italiana.",
+      "lightHex": "E1F5EE", "accentHex": "5DCAA5", "screenTitle": "Torno subito*"
+    },
+    {
+      "emoji": "🙏", "text": "In preghiera", "colorHex": "1E2A44", "scene": "preghiera",
+      "joke": "Dio, vorrei soldi.\nIBAN in allegato. Amen.",
+      "lightHex": "E8EDF7", "accentHex": "F2C94C"
+    }
+  ],
+  "custom": {
+    "emoji": "📍", "text": "Altro", "colorHex": "72243E", "scene": "altro",
+    "joke": "Sono da qualche parte.\nFidati.",
+    "lightHex": "FBEAF0", "accentHex": "ED93B1"
+  }
+}

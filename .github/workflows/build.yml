@@ -1,0 +1,63 @@
+name: build
+
+# Builds the Mac app and the Windows exe on every push.
+# Push a tag like v1.1.0 to also publish both in a GitHub Release.
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mac:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build universal app
+        run: ./mac/build.sh --zip
+      - name: Render a test screen
+        run: '"mac/build/Dove Sono.app/Contents/MacOS/DoveSono" --render 7 mac/build/test-mac.png 1440 900'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DoveSono-mac
+          path: |
+            mac/build/DoveSono-mac.zip
+            mac/build/test-mac.png
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Build single-file exe
+        shell: pwsh
+        run: ./windows/build.ps1
+      - name: Render a test screen
+        shell: pwsh
+        run: |
+          Start-Process -Wait -FilePath windows/dist/DoveSono.exe -ArgumentList '--render','7','windows/dist/test-windows.png','1920','1080'
+          if (-not (Test-Path windows/dist/test-windows.png)) { throw "render failed" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DoveSono-windows
+          path: |
+            windows/dist/DoveSono.exe
+            windows/dist/test-windows.png
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [mac, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            DoveSono-mac/DoveSono-mac.zip
+            DoveSono-windows/DoveSono.exe

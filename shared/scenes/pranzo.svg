@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 18 150 150" width="150" height="150" font-family="Helvetica Neue, Helvetica, Arial">
+<ellipse cx="80" cy="148" rx="62" ry="15" fill="#fff" stroke="#173404" stroke-width="2"/>
+<ellipse cx="80" cy="146" rx="42" ry="9" fill="#F1EFE8"/>
+<path d="M40 144 q40 -70 80 0 z" fill="#FAC775"/>
+<g stroke="#BA7517" stroke-width="1.5" fill="none"><path d="M50 138 q10 -20 22 -4 q10 -24 22 0 q8 -18 18 2"/><path d="M58 126 q10 -18 22 -2 q8 -18 18 0"/><path d="M66 112 q12 -14 24 0"/></g>
+<path d="M58 100 q22 -14 44 0 q-6 10 -22 10 q-16 0 -22 -10z" fill="#E24B4A"/>
+<circle cx="80" cy="96" r="7" fill="#791F1F"/>
+<circle cx="72" cy="100" r="2" fill="#97C459"/><circle cx="90" cy="102" r="2" fill="#97C459"/>
+<g stroke="#D3D1C7" stroke-width="3" stroke-linecap="round"><line x1="128" y1="60" x2="114" y2="120"/><line x1="124" y1="56" x2="128" y2="44"/><line x1="130" y1="58" x2="134" y2="46"/><line x1="136" y1="60" x2="140" y2="48"/></g>
+<path d="M112 110 q8 -10 14 0 q-6 10 -14 0" fill="none" stroke="#FAC775" stroke-width="2"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 18 150 150" width="150" height="150" font-family="Helvetica Neue, Helvetica, Arial">
+<g fill="#F5C4B3"><circle cx="45" cy="118" r="11"/><circle cx="82" cy="112" r="11"/><circle cx="119" cy="118" r="11"/></g>
+<g fill="#26215C"><circle cx="42" cy="117" r="1.5"/><circle cx="48" cy="117" r="1.5"/><circle cx="79" cy="111" r="1.5"/><circle cx="85" cy="111" r="1.5"/></g>
+<path d="M114 118 h4 M121 118 h4" stroke="#26215C" stroke-width="1.5"/>
+<text x="132" y="104" fill="#AFA9EC" font-size="11">zzz</text>
+<ellipse cx="82" cy="146" rx="66" ry="16" fill="#26215C" stroke="#7F77DD" stroke-width="1.5"/>
+<rect x="18" y="52" width="58" height="22" rx="8" fill="#EEEDFE"/>
+<path d="M36 74 l4 8 l6 -8" fill="#EEEDFE"/>
+<text x="47" y="67" text-anchor="middle" fill="#3C3489" font-size="11" font-weight="bold">sinergia!</text>
+<rect x="74" y="34" width="76" height="22" rx="8" fill="#EEEDFE"/>
+<path d="M90 56 l2 10 l8 -10" fill="#EEEDFE"/>
+<text x="112" y="49" text-anchor="middle" fill="#3C3489" font-size="11" font-weight="bold">allineiamoci</text>
+</svg>
