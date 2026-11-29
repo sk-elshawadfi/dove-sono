@@ -5,6 +5,6 @@ Set-Location $PSScriptRoot
 
 dotnet publish DoveSono.csproj -c Release -r win-x64 --self-contained true `
   -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
-  -p:DebugType=none -o dist
+  -p:EnableCompressionInSingleFile=true -p:DebugType=none -o dist
 
 Write-Host "Built $PSScriptRoot\dist\DoveSono.exe"
